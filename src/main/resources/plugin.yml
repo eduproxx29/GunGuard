@@ -1,0 +1,6 @@
+name: GunGuard
+version: 1.0
+main: com.eduproxx.gunguard.GunGuard
+api-version: '1.21'
+author: EDUPROXX29
+description: Pistola/mosquete crafteable que consume pólvora y balas del inventario al disparar.
